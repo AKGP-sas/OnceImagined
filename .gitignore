@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+build/
+
+# Vite
+.vite/
+*.timestamp-*.mjs
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Contact form submissions
+server/data/inquiries.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS and editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
